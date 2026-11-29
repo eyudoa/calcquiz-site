@@ -1,2 +1,0 @@
-# calcquiz-site
-index
